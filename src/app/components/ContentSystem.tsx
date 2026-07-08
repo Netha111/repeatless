@@ -49,14 +49,14 @@ const ContentSystem: React.FC = () => {
             </p>
             <p>
               Built for businesses that demand growth, this hands-free operation replaces manual coordination with intelligent systems.
-              Whether you're a startup or scaling agency, maintain a continuous digital presence and let your marketing run on autopilot
+              Whether you&apos;re a startup or scaling agency, maintain a continuous digital presence and let your marketing run on autopilot
               while you focus on results.
             </p>
           </div>
 
           <div className="pt-4">
             <a
-              href="https://calendly.com/chandannetha/30min"
+              href="https://cal.com/chandan-kumar-zhrofj/30min"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-[#4D00FF] rounded-full text-white font-medium hover:bg-[#3d00cc] transition-all group"
