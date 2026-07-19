@@ -58,6 +58,12 @@ export default function Footer() {
           <p className="text-sm leading-5 text-white/60 font-poppins mt-6">
             © 2026 Repeatless. All rights reserved.
           </p>
+
+          {/* Legal Links */}
+          <div className="flex gap-4 text-sm">
+            <Link href="/privacy-policy" className="text-white/60 hover:text-white transition">Privacy Policy</Link>
+            <Link href="/terms-of-service" className="text-white/60 hover:text-white transition">Terms of Service</Link>
+          </div>
         </div>
 
         {/* Quick Links */}
